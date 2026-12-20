@@ -1,6 +1,6 @@
 ## Hi there  <img src="https://raw.githubusercontent.com/hadyrashwan/hadyrashwan/master/media/wave.gif" width="26px" height="26px" />
 
-> Hello, I'm Hadi, a seasoned professional in backend engineering with a focus on cloud computing and web tech.
+> Hello, I'm Hadi, a seasoned professional in backend engineering with a focus on cloud computing and web tech. Currently working as a senior Software Engineer at Hostelworld.
 
 ## Stats <sub><img src="https://raw.githubusercontent.com/hadyrashwan/hadyrashwan/master/media/graph.gif" width="40px" height="40px" /></sub>
 
